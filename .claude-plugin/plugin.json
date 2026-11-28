@@ -1,0 +1,26 @@
+{
+  "name": "eptx",
+  "displayName": "Eptx",
+  "version": "1.0.0",
+  "description": "Remove image backgrounds, transcribe audio and video, clean up noisy speech and make voiceovers with Eptx, on private hardware. Sign in with your Eptx account.",
+  "author": {
+    "name": "Eptx",
+    "email": "contact@eptx.space",
+    "url": "https://eptx.space"
+  },
+  "homepage": "https://eptx.space/developers#mcp",
+  "repository": "https://github.com/Eptx-Space/eptx-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "background-removal",
+    "images",
+    "photos",
+    "ecommerce",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://eptx.space/developers#mcp",
+  "supportUrl": "https://eptx.space/developers",
+  "privacyPolicyUrl": "https://eptx.space/privacy",
+  "termsOfServiceUrl": "https://eptx.space/terms"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "eptx",
+  "displayName": "Eptx",
+  "version": "1.0.0",
+  "description": "Remove image backgrounds, transcribe audio and video, clean up noisy speech and make voiceovers with Eptx, on private hardware. Sign in with your Eptx account.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Remove the background of every product photo in ./images and save transparent PNGs next to them",
+    "Transcribe interview.mp4 and save English subtitles as interview.srt",
+    "Clean up the background noise in podcast_raw.wav and save it as WAV"
+  ],
+  "author": {
+    "name": "Eptx",
+    "url": "https://eptx.space"
+  },
+  "homepage": "https://eptx.space/developers#mcp",
+  "repository": "https://github.com/Eptx-Space/eptx-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "background removal",
+    "remove background",
+    "images",
+    "photos",
+    "ecommerce",
+    "cutout",
+    "transparent png"
+  ]
+}

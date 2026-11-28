@@ -1,0 +1,15 @@
+{
+  "name": "eptx",
+  "description": "Eptx photo and audio tools for Claude Code",
+  "owner": {
+    "name": "Eptx",
+    "email": "contact@eptx.space"
+  },
+  "plugins": [
+    {
+      "name": "eptx",
+      "source": "./",
+      "description": "Background removal, transcription, noise removal and voiceovers with Eptx (sign in with your Eptx account)"
+    }
+  ]
+}

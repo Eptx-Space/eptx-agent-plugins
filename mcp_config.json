@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "eptx": {
+      "serverUrl": "https://api.eptx.space/mcp"
+    }
+  }
+}
