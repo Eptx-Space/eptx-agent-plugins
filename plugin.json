@@ -2,8 +2,8 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "eptx",
   "displayName": "Eptx",
-  "version": "1.0.0",
-  "description": "Remove image backgrounds, transcribe audio and video, clean up noisy speech and make voiceovers with Eptx, on private hardware. Sign in with your Eptx account.",
+  "version": "1.1.0",
+  "description": "Remove image backgrounds, restore photos, transcribe audio and video, clean up noisy speech and make voiceovers with Eptx, on private hardware. Sign in with your Eptx account.",
   "author": {
     "name": "Eptx",
     "url": "https://eptx.space"

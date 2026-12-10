@@ -9,7 +9,7 @@
     {
       "name": "eptx",
       "source": "./",
-      "description": "Background removal, transcription, noise removal and voiceovers with Eptx (sign in with your Eptx account)"
+      "description": "Background removal, photo restoration, transcription, noise removal and voiceovers with Eptx (sign in with your Eptx account)"
     }
   ]
 }

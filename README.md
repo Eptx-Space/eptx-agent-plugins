@@ -1,6 +1,6 @@
 # Eptx for AI agents
 
-Remove image backgrounds, transcribe audio and video, remove noise from speech and make voiceovers from Claude Code, Codex, Antigravity, Cursor and any MCP client, processed on Eptx's own
+Remove image backgrounds, restore old or blurry photos, transcribe audio and video, remove noise from speech and make voiceovers from Claude Code, Codex, Antigravity, Cursor and any MCP client, processed on Eptx's own
 hardware. Files are never used for training and are deleted after 24 hours unless you keep them.
 
 You sign in with your Eptx account in the browser the first time the tools connect: no API key to paste.
@@ -29,6 +29,8 @@ codex mcp login eptx
 
 **Any other MCP client**: `https://api.eptx.space/mcp` (Streamable HTTP, OAuth sign-in).
 
+**Transcripts only?** `https://api.eptx.space/mcp/captions` (Eptx Captions) serves just transcription and the free account tools, with the same sign-in and prices.
+
 ## Tools
 | Tool | Cost |
 |---|---|
@@ -36,6 +38,7 @@ codex mcp login eptx
 | `estimate_cost`: what a batch will cost | free |
 | `create_upload`: upload a local file with curl | free |
 | `remove_background`: transparent PNG/WebP/JPG, crop, background colour | 20 credits ($0.02) per image |
+| `restore_photo`: fix blurry, grainy, old or damaged photos (up to 1080p) | 60 credits ($0.06) per image |
 | `transcribe_audio`: text, SRT, VTT or JSON with timings | 200 credits ($0.20) per hour of audio |
 | `remove_noise`: clean speech recordings | 120 credits ($0.12) per minute |
 | `text_to_speech` + `list_voices`: voiceovers with named voices | 80 credits ($0.08) per 1,000 characters |
@@ -49,6 +52,7 @@ retry-safe calls.
 - "Remove the background of every product photo in ./images and save transparent PNGs next to them"
 - "How many Eptx credits do I have, and what would 200 background removals cost?"
 - "Transcribe interview.mp4 and save English subtitles as interview.srt"
+- "Restore old-family-photo.jpg and save it as restored.png"
 - "Cut out the person in hero.jpg, crop to them with a 5% margin, and save it as WebP"
 
 ## What's in this repository
