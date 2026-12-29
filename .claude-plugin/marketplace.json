@@ -1,6 +1,6 @@
 {
   "name": "eptx",
-  "description": "Eptx photo and audio tools for Claude Code",
+  "description": "Eptx photo, video and audio tools for Claude Code",
   "owner": {
     "name": "Eptx",
     "email": "contact@eptx.space"
@@ -9,7 +9,7 @@
     {
       "name": "eptx",
       "source": "./",
-      "description": "Background removal, photo restoration, transcription, noise removal and voiceovers with Eptx (sign in with your Eptx account)"
+      "description": "Edit and create images and videos, dub, remove backgrounds, restore, transcribe, clean up speech and make voiceovers with Eptx (sign in with your Eptx account)"
     }
   ]
 }

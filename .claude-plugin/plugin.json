@@ -1,8 +1,8 @@
 {
   "name": "eptx",
   "displayName": "Eptx",
-  "version": "1.1.0",
-  "description": "Remove image backgrounds, restore photos, transcribe audio and video, clean up noisy speech and make voiceovers with Eptx, on private hardware. Sign in with your Eptx account.",
+  "version": "1.2.0",
+  "description": "Edit and create images and videos, dub recordings, remove backgrounds, restore photos, transcribe audio and video, clean up speech and make voiceovers with Eptx, on private hardware. Sign in with your Eptx account.",
   "author": {
     "name": "Eptx",
     "email": "contact@eptx.space",
@@ -16,7 +16,11 @@
     "images",
     "photos",
     "ecommerce",
-    "mcp"
+    "mcp",
+    "ai-image",
+    "ai-video",
+    "dubbing",
+    "transcription"
   ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://eptx.space/developers#mcp",

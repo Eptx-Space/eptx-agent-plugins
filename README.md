@@ -1,6 +1,6 @@
 # Eptx for AI agents
 
-Remove image backgrounds, restore old or blurry photos, transcribe audio and video, remove noise from speech and make voiceovers from Claude Code, Codex, Antigravity, Cursor and any MCP client, processed on Eptx's own
+Edit and create images and videos, dub recordings into 29 languages, remove backgrounds, restore photos, transcribe audio and video, remove noise from speech and make voiceovers from Claude Code, Codex, Antigravity, Cursor and any MCP client, processed on Eptx's own
 hardware. Files are never used for training and are deleted after 24 hours unless you keep them.
 
 You sign in with your Eptx account in the browser the first time the tools connect: no API key to paste.
@@ -38,13 +38,19 @@ codex mcp login eptx
 | `estimate_cost`: what a batch will cost | free |
 | `create_upload`: upload a local file with curl | free |
 | `remove_background`: transparent PNG/WebP/JPG, crop, background colour | 20 credits ($0.02) per image |
+| `edit_image`: change a photo by describing the change | 15 credits ($0.015) up to 1 megapixel, 20 ($0.02) up to 2 |
+| `generate_image`: a picture from a description | 15 credits ($0.015) up to 1 megapixel, 20 ($0.02) up to 2 |
 | `restore_photo`: fix blurry, grainy, old or damaged photos (up to 1080p) | 60 credits ($0.06) per image |
-| `transcribe_audio`: text, SRT, VTT or JSON with timings | 200 credits ($0.20) per hour of audio |
+| `generate_video` + `get_video`: a 1-5 second clip from words or from a photo | 50 credits ($0.05) per second at 480p, 80 ($0.08) at 720p |
+| `edit_video` + `get_video`: replace the main person, transfer movements to a character, extend the frame (clips up to 5 seconds) | 120 credits ($0.12) per second at 480p, 350 ($0.35) at 720p; extend 30 ($0.03) |
+| `dub_audio` + `get_dub`: dub into 29 languages in the speaker's own voice (up to 10 minutes) | 350 credits ($0.35) per minute |
+| `transcribe_audio`: text, SRT, VTT or JSON with timings, more than 80 languages | 200 credits ($0.20) per hour of audio |
 | `remove_noise`: clean speech recordings | 120 credits ($0.12) per minute |
 | `text_to_speech` + `list_voices`: voiceovers with named voices | 80 credits ($0.08) per 1,000 characters |
 | `list_recent_results` / `get_result`: results from the last 24 hours | free |
 
-Failed calls are refunded automatically. More photo and audio tools appear as they open.
+Failed calls are refunded automatically. Videos and dubs run in the background: the agent gets a job id and asks for the result.
+Only use people and voices you have permission for.
 The bundled `remove-backgrounds` skill teaches the agent the efficient flow: cost check first, uploads with curl,
 retry-safe calls.
 
@@ -52,6 +58,9 @@ retry-safe calls.
 - "Remove the background of every product photo in ./images and save transparent PNGs next to them"
 - "How many Eptx credits do I have, and what would 200 background removals cost?"
 - "Transcribe interview.mp4 and save English subtitles as interview.srt"
+- "Dub intro.mp4 into Spanish, it's my own voice"
+- "Put the shoes from shoes.jpg on a wooden table, soft morning light"
+- "Make a 5 second video of a paper boat on a calm pond"
 - "Restore old-family-photo.jpg and save it as restored.png"
 - "Cut out the person in hero.jpg, crop to them with a 5% margin, and save it as WebP"
 

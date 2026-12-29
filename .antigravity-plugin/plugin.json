@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "eptx",
   "displayName": "Eptx",
-  "version": "1.1.0",
-  "description": "Remove image backgrounds, restore photos, transcribe audio and video, clean up noisy speech and make voiceovers with Eptx, on private hardware. Sign in with your Eptx account.",
+  "version": "1.2.0",
+  "description": "Edit and create images and videos, dub recordings, remove backgrounds, restore photos, transcribe audio and video, clean up speech and make voiceovers with Eptx, on private hardware. Sign in with your Eptx account.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
     "Remove the background of every product photo in ./images and save transparent PNGs next to them",
@@ -24,6 +24,10 @@
     "photos",
     "ecommerce",
     "cutout",
-    "transparent png"
+    "transparent png",
+    "ai-image",
+    "ai-video",
+    "dubbing",
+    "transcription"
   ]
 }
